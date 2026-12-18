@@ -60,6 +60,7 @@ a[style*="border-radius: 6px"]:hover,button[type="submit"]:hover{transform:trans
 </style>
 <script>
 (function(){
+  document.querySelectorAll('[data-expire]').forEach(function(el){if(new Date()>=new Date(el.getAttribute('data-expire'))) el.remove();});
   var hdr=document.querySelector('.fc-hdr');
   /* en-tête au défilement */
   var last=0;
